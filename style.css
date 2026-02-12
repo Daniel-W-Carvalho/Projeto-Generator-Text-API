@@ -1,0 +1,108 @@
+:root {
+    --font: "Kumbh Sans", sans-serif;
+    --cor-title: hsl(150, 100%, 66%);
+    --cor-text: hsl(193, 38%, 86%);
+    --background: hsl(218, 23%, 16%);
+    --card: hsl(217, 19%, 24%);
+    --cor-botao: hsl(150, 100%, 66%);
+}
+
+body{
+    min-width: 100%;
+    min-height: 100vh;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 0;
+    font-family: var(--font);
+    font-weight: 800;
+    background-color: var(--background);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--card);
+    color: var(--cor-text);
+    padding: 1.875rem;
+    border-radius: 1.25rem;
+    max-width: 31.25rem;
+}
+
+.container .title {
+    font-size: 0.75rem;
+    letter-spacing: 0.188rem;
+    color: var(--cor-title);
+    padding-top: 1.25rem;
+}
+
+.container .text {
+    font-size: 1.875rem;
+    max-width: 85%;
+    font-weight: 600;
+    flex-wrap: wrap;
+}
+
+.img-divider {
+    background-image: url(./image/pattern-divider-desktop.svg);
+    width: 100%;
+    height: 1rem;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-bottom: 1.875rem;
+}
+
+.container .btn {
+    width: 3.75rem;
+    height: 3.75rem;
+    border-radius: 50%;
+    border: none;
+    text-align: center;
+    background-color: var(--cor-botao);
+    position: absolute;
+    bottom: -1.875rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all .5s ease;
+}
+
+.container .btn:hover {
+    box-shadow: 0px 0px 26px -1px rgba(82,255,168,1);
+    -webkit-box-shadow: 0px 0px 26px -1px rgba(82,255,168,1);
+    -moz-box-shadow: 0px 0px 26px -1px rgba(82,255,168,1);
+}
+
+.container .btn .img-dice {
+    transition: transform 2s ease;
+}
+
+.container .btn:hover .img-dice {
+    transform: rotate(360deg);
+}
+
+@media (max-width: 375px) {
+    .container {
+        max-width: 300px;
+        padding: 20px;
+    }
+
+    .container .title {
+        font-size: 0.70rem;
+    }
+
+    .img-divider {
+        background-image: url(./image/pattern-divider-mobile.svg);
+        width: 100%;
+        height: 1rem;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+}
